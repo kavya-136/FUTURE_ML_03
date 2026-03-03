@@ -1,0 +1,6 @@
+job_sample.csv
+.ipynb_checkpoints/
+__pycache__/
+*.pkl
+*.h5
+.env
